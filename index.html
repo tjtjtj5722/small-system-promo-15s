@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>내가 잠든 사이에도 일하는 작은 시스템 — 15초 홍보영상</title>
+    <meta
+      name="description"
+      content="서나실 저 《내가 잠든 사이에도 일하는 작은 시스템》 9:16 15초 무음 홍보영상"
+    />
+    <meta property="og:title" content="내가 잠든 사이에도 일하는 작은 시스템 — 15초 홍보영상" />
+    <meta
+      property="og:description"
+      content="코딩 없이 무료 도구로 영상·신청·알림 3단계 자동화 흐름을 만드는 AI 실습서"
+    />
+    <meta property="og:image" content="./book-cover.jpg" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(circle at top, #13254a 0%, #070d1c 65%);
+        color: #f8fafc;
+        font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 28px 16px 48px;
+      }
+      .wrap {
+        width: 100%;
+        max-width: 440px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(250, 204, 21, 0.16);
+        border: 1px solid rgba(250, 204, 21, 0.55);
+        color: #fef08a;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      h1 {
+        margin: 0;
+        font-size: 22px;
+        line-height: 1.35;
+        text-align: center;
+        word-break: keep-all;
+      }
+      .subtitle {
+        margin: -8px 0 0;
+        font-size: 14px;
+        color: #cbd5e1;
+        text-align: center;
+        word-break: keep-all;
+      }
+      .video-shell {
+        width: 100%;
+        aspect-ratio: 9 / 16;
+        border-radius: 22px;
+        overflow: hidden;
+        background: #000;
+        border: 2px solid rgba(148, 163, 184, 0.28);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      }
+      video {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+      }
+      .actions {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        text-decoration: none;
+        padding: 14px 18px;
+        border-radius: 14px;
+        font-size: 15px;
+        font-weight: 700;
+        transition: transform 0.15s ease, opacity 0.15s ease;
+      }
+      .btn:hover {
+        opacity: 0.92;
+        transform: translateY(-1px);
+      }
+      .btn-primary {
+        background: linear-gradient(90deg, #facc15, #f59e0b);
+        color: #0f172a;
+      }
+      .btn-secondary {
+        background: rgba(30, 41, 59, 0.85);
+        color: #e2e8f0;
+        border: 1px solid rgba(148, 163, 184, 0.35);
+      }
+      .meta {
+        font-size: 12px;
+        color: #94a3b8;
+        text-align: center;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <span class="badge">출간 예정 · 15초 무음 세로 홍보영상 (9:16)</span>
+      <h1>내가 잠든 사이에도 일하는 작은 시스템</h1>
+      <p class="subtitle">서나실 저 · 두온교육(주) · AI와 자동화 실전 실습서</p>
+
+      <div class="video-shell">
+        <video
+          controls
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="./book-cover.jpg"
+        >
+          <source src="./small-system-promo-15s-mute.webm" type="video/webm" />
+          <source src="./small-system-promo-15s-mute.mp4" type="video/mp4" />
+          브라우저가 동영상 재생을 지원하지 않습니다. 아래 버튼으로 다운로드해 주세요.
+        </video>
+      </div>
+
+      <div class="actions">
+        <a
+          class="btn btn-primary"
+          href="./small-system-promo-15s-mute.webm"
+          download="내가잠든사이에도_홍보영상_15초_무음.webm"
+        >
+          15초 무음 WebM 다운로드
+        </a>
+        <a
+          class="btn btn-secondary"
+          href="./small-system-promo-15s-mute.mp4"
+          download="내가잠든사이에도_홍보영상_15초_무음.mp4"
+        >
+          모바일 호환 MP4 다운로드
+        </a>
+      </div>
+
+      <p class="meta">
+        소리 없이 보아도 이해되도록 제작된 1080×1920 (15초) 영상입니다.<br />
+        문제(밤 11시 미응답 알림) → 약속(3단계 자동 연결) → 행동(출간 후 구매하기)
+      </p>
+    </main>
+  </body>
+</html>
